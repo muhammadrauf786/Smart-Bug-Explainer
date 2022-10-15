@@ -1,0 +1,3 @@
+body { font-family: sans-serif; padding: 20px; }
+textarea { width: 100%; height: 100px; }
+#result { margin-top: 20px; background: #eee; padding: 10px; }
